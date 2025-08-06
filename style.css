@@ -1,0 +1,31 @@
+* {
+    margin: 0;
+}
+
+/* Target elements by their names */
+
+li {
+    list-style-type: none;
+}
+
+/* Target class with a dot (.) */
+.nav-container {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+
+.nav-text-container {
+    display: flex;
+    gap: 20px;
+    align-items: center;
+}
+
+.get-started {
+    font-weight: bold;
+    background-color: green;
+    color: white;
+    padding: 10px 15px;
+    border-radius: 20px;
+}
+
